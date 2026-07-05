@@ -1,0 +1,14 @@
+Feature,Segment,Applications,Approved,Rejection,Approval_Rate,Rejection_Rate
+Education,Graduate,480,340,140,0.708,0.292
+Education,Not Graduate,134,82,52,0.612,0.388
+Married,No,213,134,79,0.629,0.371
+Married,Yes,401,288,113,0.718,0.282
+Property_Area,Rural,179,110,69,0.615,0.385
+Property_Area,Semiurban,233,179,54,0.768,0.232
+Property_Area,Urban,202,133,69,0.658,0.342
+Self_Employed,No,532,366,166,0.688,0.312
+Self_Employed,Yes,82,56,26,0.683,0.317
+Gender,Female,112,75,37,0.67,0.33
+Gender,Male,502,347,155,0.691,0.309
+Credit_History,0,89,7,82,0.079,0.921
+Credit_History,1,525,415,110,0.79,0.21

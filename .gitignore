@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+.ipynb_checkpoints/
+loan_dashboard/database/predictions.db
+streamlit_app/loan_dashboard/database/predictions.db
+*.db-journal
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
