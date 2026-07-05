@@ -5,8 +5,7 @@ the Kaggle Loan Prediction dataset — covering data cleaning, statistical EDA, 
 feature engineering, model training/tuning, explainability (SHAP), a full interactive
 dashboard, SQL integration, and Power BI reporting.
 
-Built as a portfolio project for **Data Analyst**, **Business Analyst**, and **Junior Data
-Scientist** roles.
+https://loanapprovalpredictionbankingriskanalysis.streamlit.app/ --Clickable Link
 
 ---
 
@@ -73,13 +72,6 @@ loan-prediction-project/
 ├── .gitignore
 └── LICENSE
 ```
-
-> **Note:** `loan_dashboard/` is the complete, tested, production-quality application.
-> `streamlit_app/` was an earlier single-page prototype built before the fuller spec was
-> defined — it still works, but `loan_dashboard/` is what should be linked from a resume
-> or LinkedIn post.
-
----
 
 ## Methodology
 
