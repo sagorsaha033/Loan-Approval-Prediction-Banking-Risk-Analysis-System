@@ -130,7 +130,7 @@ untuned Random Forest and XGBoost were overfitting meaningfully (train-val ROC-A
 ## Getting Started
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sagorsaha033
 cd loan-prediction-project
 
 # Run the notebooks in order (Google Colab or local Jupyter)
